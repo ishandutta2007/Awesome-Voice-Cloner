@@ -93,6 +93,7 @@ The global AI voice cloning and synthetic speech market is estimated at **$3.0B�
 | **[Typecast](https://typecast.ai/)** | **500 Global** | **$34.5M Raised** (~$6.8M ARR) | Free (5 mins download/mo) \| Starts $8.99/mo | 👤 Instant cloning with very short samples & friendly UI. |
 | **[Murf.ai](https://murf.ai/)** | **Antler** (India) | **$11.5M Raised** (~$20M ARR) | Free (10 mins total) \| Starts $19/mo | 🎙️ Studio-quality cloning with emotional range. Ideal for narration. |
 | **[Hessian](https://hessian.ai/)** | **YC** (S25) | **$500K Raised** (Seed) | Contact for Demo | 📈 Operations automation; narrating business workflows with clones. |
+| **[Magic Hour AI Voice Cloner](https://magichour.ai/products/ai-voice-cloner)** | — | Independent startup | Free (no signup to try) \| [Paid plans](https://magichour.ai/pricing) | 🎙️ Browser-based instant personal voice cloning from 3+ seconds of speech, integrated with Magic Hour's AI video, image, and audio platform and API/SDKs. |
 
 ---
 
