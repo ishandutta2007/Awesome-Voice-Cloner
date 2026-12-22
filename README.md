@@ -132,6 +132,7 @@ The global AI voice cloning and synthetic speech market is estimated at **$3.0B�
 | **[Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio)** [![GitHub_Stars](https://img.shields.io/github/stars/QwenLM/Qwen2-Audio?style=social&color=white)](https://github.com/QwenLM/Qwen2-Audio/stargazers) | **Alibaba** | 👑 Audio foundation model capable of voice understanding, speech analysis, and multimodal audio tasks. |
 | **[TADA](https://github.com/humeai/tada)** [![GitHub_Stars](https://img.shields.io/github/stars/humeai/tada?style=social&color=white)](https://github.com/humeai/tada/stargazers) | **Hume AI** | 🚫 Zero-hallucination long-form conversational speech generation and expressive audio modeling. |
 | **[Tsubaki TTS Engine](https://github.com/MrHryhorii/SmartStack/tree/main/ONNX_Runner)** [![GitHub_Stars](https://img.shields.io/github/stars/MrHryhorii/SmartStack?style=social&color=white)](https://github.com/MrHryhorii/SmartStack/stargazers) | Independent | Local C#/.NET TTS server combining Piper speech synthesis with OpenVoice V2 voice cloning, real-time streaming, and an OpenAI-compatible API for Windows and Linux. |
+| **[FireVoice](https://github.com/fabwaseem/firevoice)** [![GitHub_Stars](https://img.shields.io/github/stars/fabwaseem/firevoice?style=social&color=white)](https://github.com/fabwaseem/firevoice/stargazers) | Independent | 🖥️ Desktop app for voice cloning, text to speech and dubbing that runs on your own computer (Windows, macOS, Linux). Some optional models are non-commercial. |
 
 ---
 
